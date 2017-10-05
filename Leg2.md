@@ -6,6 +6,7 @@ Main views of our app is as following.
 
 ### Login:
 The first view of our app is a log-in screen. Users can the their username and password to log in to our app. If the user doesn't have an account, then tap the sign-up button to create an account. Otherwise, the user can use their information to log in.
+
 ![](https://https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/login.png.ico)
 <img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/login.png" width="200">
 
