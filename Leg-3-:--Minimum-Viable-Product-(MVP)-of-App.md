@@ -13,9 +13,9 @@
 
 Screen Shots
 
-<img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/r_login.png" width="400">
-<img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/r_signup.png" width="400">
-<img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/matchh.png" width="400">
-<img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/match.png" width="400">
-<img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/toolbar.png" width="400">
-<img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/r_account.png" width="400">
+<img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/r_login.png" width="300">
+<img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/r_signup.png" width="300">
+<img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/matchh.png" width="300">
+<img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/match.png" width="300">
+<img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/toolbar.png" width="300">
+<img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/r_account.png" width="300">
