@@ -9,11 +9,10 @@ We use username as the key for each user in our database, and each user have fiv
 
 1. Open the app and click signup button
 2. Fill the username and password to signup as a new user. In this part, we add more conditional statements to find if the the inputs by user are correct, if not, we will toast a prompt message to user. 
-![](https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/toast1.png.ico)
-<img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/toast1.png" width="200">
 
-![](https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/toast2.png.ico)
-<img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/toast2.png" width="200">
+<img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/toast1.png" width="400">
+
+<img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/toast2.png" width="400">
 
 3. Use _intent.putExtra()_ and _intent.getStringExtra()_ to transfer the user's username to next view when click the button.
 
