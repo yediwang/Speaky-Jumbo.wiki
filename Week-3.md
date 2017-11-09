@@ -24,7 +24,7 @@ We use the Android Emulator Nesus 5X API 26 for the following screen shot
 ![](https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/r_menu.png.ico)
 <img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/r_menu.png" width="200">
 
-![](https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/r_accountogin.png.ico)
+![](https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/r_account.png.ico)
 <img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/r_account.png" width="200">
 
 
