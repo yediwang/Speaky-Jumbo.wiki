@@ -18,8 +18,8 @@ We use username as the key for each user in our database, and each user have fiv
 
 ### Problems
 
-1. Using SQLite to build our database is hard to see our database table intuitive which means hard to debug.
-2. Our database is on our local computer binding on the app package, so we still need a webserver.
+1. Using SQLite to build our database is very hard to check the table directly because the database stored inside the phone, and we can't extract it out unless we root the phone, which makes it really hard to debug.
+2. Our database stores in the local path, use SQLite is just for testing, it is a transition to the next step, in which we will need a webserver.
 
 
 
