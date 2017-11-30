@@ -7,4 +7,7 @@ We add an url attribute to each user in our database, and allow users to upload 
 
 Screen shots:
 
+<img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/app2.png" width="300">
+<img src="https://github.com/yediwang/Speaky-Jumbo/blob/master/pics/app3.png" width="300">
+
  
